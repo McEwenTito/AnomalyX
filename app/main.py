@@ -1,6 +1,8 @@
 from fastapi import FastAPI
 from app.endpoints import health, model_status, threat_detection, logs, alerts
 
+import utils.transport
+import utils.session
 app = FastAPI(title="AI Cybersecurity API")
 
 app.include_router(health.router, prefix="/api")
